@@ -3,7 +3,7 @@ import { createRoot } from "react-dom/client";
 import { motion, AnimatePresence } from "framer-motion";
 import { KokoroTTS } from "kokoro-js";
 // PEGA AQUI LA URL DE TU BACKEND EN RENDER (sin barra al final):
-const URL_BACKEND = "https://TU-APP.onrender.com";
+const URL_BACKEND = "https://aula-kokoro-backend-5.onrender.com";
 function App() {
   const [paso, setPaso] = useState("subir");
   const [cargando, setCargando] = useState(false);
